@@ -44,3 +44,6 @@
 ## 9. Documentation
 
 * Update Wiki and in code comments.
+
+## 10. Overall Workflow
+<img width="240" alt="image" src="https://github.com/user-attachments/assets/f81de31e-f31b-4105-86f0-9044fe3108d1" />
