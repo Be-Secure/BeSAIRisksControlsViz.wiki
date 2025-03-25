@@ -18,10 +18,29 @@
 * **Branching:** Use feature branches.
 * **Commit Messages:** Follow a consistent format.
 
-## 4. Testing
+## 4. Test-Driven Development (TDD)
 
-* (Specify: Unit testing, integration testing)
-* (Specify: Testing frameworks)
+* **TDD Workflow:**
+    1.  Write a test for a specific functionality.
+    2.  Run the test to confirm it fails (as expected).
+    3.  Write the minimum code to pass the test.
+    4.  Run the test again (it should pass).
+    5.  Refactor the code.
+    6.  Repeat.
+* **Testing Conventions:**
+    * Tests are located in a dedicated `tests` folder or similar.
+    * Use descriptive test names.
+    * Write clear and concise test assertions.
+    * Aim for high code coverage.
+    * Use code assistance tools (e.g., GitHub Copilot) to generate test stubs and suggestions.
+* **Testing Approach:**
+    * We use automated testing to ensure the quality and reliability of the code. Refer to the project's documentation for details on the specific testing framework and setup.
+* **Test Coverage:**
+    * We aim for high test coverage. We use coverage reports to identify areas of code that lack sufficient testing.
+* **Integration Tests:**
+    * For testing the chord chart rendering and other complex interactions, we use integration tests that verify the system behaves correctly with different datasets and states.
+* **UI Component Testing (If Applicable):**
+    * If the project involves a UI framework, we use appropriate tools to test UI components, ensuring they render correctly and respond to user interactions.
 
 ## 5. Code Reviews
 
@@ -46,4 +65,5 @@
 * Update Wiki and in code comments.
 
 ## 10. Overall Workflow
+
 <img width="240" alt="image" src="https://github.com/user-attachments/assets/f81de31e-f31b-4105-86f0-9044fe3108d1" />
